@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stakeholder Alignment"
+  short_description: "Empathetic clarity for hard alignment"
+  default_prompt: "Use $stakeholder-alignment to align people, tone, and constraints without avoiding hard truths."

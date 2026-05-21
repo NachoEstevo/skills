@@ -1,0 +1,4 @@
+interface:
+  display_name: "Caffeinate"
+  short_description: "Fast orientation and steady throughput"
+  default_prompt: "Use $caffeinate to orient quickly, prioritize, and execute the next useful steps."

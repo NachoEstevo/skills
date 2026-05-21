@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delivery Captain"
+  short_description: "Autonomous inspect-build-verify loop"
+  default_prompt: "Use $delivery-captain to take this end to end with concrete evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pattern Reframe"
+  short_description: "Pattern-breaking synthesis into action"
+  default_prompt: "Use $pattern-reframe to find hidden patterns and non-obvious angles."

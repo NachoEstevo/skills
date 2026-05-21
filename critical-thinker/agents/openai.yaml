@@ -1,0 +1,4 @@
+interface:
+  display_name: "Critical Thinker"
+  short_description: "Evidence-first challenge and tradeoff review"
+  default_prompt: "Use $critical-thinker to stress-test this plan and identify the strongest objections."

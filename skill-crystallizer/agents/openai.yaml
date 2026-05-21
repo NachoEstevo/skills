@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Crystallizer"
+  short_description: "Turn workflows into reusable skills"
+  default_prompt: "Use $skill-crystallizer to convert this workflow into a reusable skill."

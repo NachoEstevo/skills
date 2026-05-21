@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Review Rigor"
+  short_description: "Find bugs, regressions, and test gaps"
+  default_prompt: "Use $code-review-rigor to review this diff as a senior engineer."

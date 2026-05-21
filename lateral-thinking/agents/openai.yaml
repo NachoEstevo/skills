@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lateral Thinking"
+  short_description: "Non-obvious options grounded in action"
+  default_prompt: "Use $lateral-thinking to reframe this problem and produce concrete options."

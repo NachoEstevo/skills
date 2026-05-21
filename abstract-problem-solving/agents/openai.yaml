@@ -1,0 +1,4 @@
+interface:
+  display_name: "Abstract Problem Solving"
+  short_description: "Model hard problems into testable steps"
+  default_prompt: "Use $abstract-problem-solving to model this problem and find the simplest path forward."

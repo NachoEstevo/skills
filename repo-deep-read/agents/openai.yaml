@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Deep Read"
+  short_description: "Repository mental model before action"
+  default_prompt: "Use $repo-deep-read to understand this repository in depth before recommending changes."

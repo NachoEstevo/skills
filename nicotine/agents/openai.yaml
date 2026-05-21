@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nicotine"
+  short_description: "Short narrow sprint on one target"
+  default_prompt: "Use $nicotine for a tight focus sprint on this one problem."

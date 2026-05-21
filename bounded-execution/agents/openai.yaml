@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bounded Execution"
+  short_description: "High-momentum bounded backlog execution"
+  default_prompt: "Use $bounded-execution to clear this bounded backlog without overbuilding."

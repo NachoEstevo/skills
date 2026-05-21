@@ -1,0 +1,4 @@
+interface:
+  display_name: "First Principles Engineering"
+  short_description: "Fundamentals for software judgment"
+  default_prompt: "Use $first-principles-engineering to reduce this work to fundamentals and define the right execution path."
