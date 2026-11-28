@@ -58,6 +58,19 @@ Restart Codex after installing so the skills are picked up in new threads.
 
 `caffeinate` and `nicotine` are metaphorical work modes only. They are not health, consumption, dosing, sourcing, medical, legal, or intoxication guidance.
 
+### External Models and Agent Workflows
+
+| Skill | Use When | Excels At |
+| --- | --- | --- |
+| [`consult-external-models`](consult-external-models/) | A decision needs independent review or a task needs another model. | Cross-reviewing important choices with Gemini and Claude Code, and delegating work from PowerShell on Windows. |
+| [`swarm`](swarm/) | You have many independent items to process. | Dispatching batches and aggregating structured results with LangChain QuickJS and `swarm_task`. |
+| [`deep-agents-core`](deep-agents-core/) | You are building a Deep Agents application. | Configuring the harness and its middleware. |
+| [`deep-agents-memory`](deep-agents-memory/) | Your agent needs memory or persistence. | Choosing filesystem, state, and store backends. |
+| [`deep-agents-orchestration`](deep-agents-orchestration/) | Your agent needs planning, delegation, or human approval. | Connecting subagents, task lists, and approval flows. |
+| [`managed-deep-agents`](managed-deep-agents/) | You are building for LangSmith's hosted runtime. | Building, testing, and deploying an agent with the `mda` CLI. |
+
+Swarm and Deep Agents Core, Memory, and Orchestration are snapshots of [LangChain's skills repository at `32d6228`](https://github.com/langchain-ai/langchain-skills/tree/32d6228affabb653720d6c20187a8a7afc292478/config/skills). The Managed Deep Agents snapshot comes from [LangChain at `e22f72f`](https://github.com/langchain-ai/langchain-skills/tree/e22f72f845926861bcabba62dfdd3bfb101de507/config/skills/managed-deep-agents). Each ships with the upstream MIT license.
+
 ## How To Choose
 
 ```text
@@ -337,7 +350,8 @@ skill-name/
   SKILL.md
   agents/
     openai.yaml
+  scripts/
 ```
 
-No extra framework is required. The value is in the trigger description, workflow, guardrails, and output shape.
+The `agents/` and `scripts/` directories are optional. Each skill documents any runtime it needs.
 
